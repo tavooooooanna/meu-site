@@ -1,0 +1,52 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #86adff, #0213ff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 25px;
+    text-align: center;
+    width: 350px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+h1 {
+    color: #ff002f;
+}
+
+.mensagem {
+    color: #302f2f;
+    margin: 20px 0;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    background: #ff0101;
+    color: white;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+button:hover {
+    background: #ff0000;
+}
+
+#surpresa {
+    margin-top: 20px;
+    font-weight: bold;
+    color: #e03535;
+}
+.foto {
+    width: 350px;
+    border-radius: 15px;
+    margin: 55px 0;
+}
